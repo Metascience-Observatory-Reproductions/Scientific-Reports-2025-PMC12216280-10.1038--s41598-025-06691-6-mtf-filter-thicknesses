@@ -13,6 +13,10 @@
 Bhatti DS, Lee J, Kim C, Choi Y, Yoon HH, Lee H-N. "Deep learning-based single-shot computational spectrometer using multilayer thin films". *Scientific Reports* 15, article 21232 (2025).
 DOI: [10.1038/s41598-025-06691-6](https://doi.org/10.1038/s41598-025-06691-6) · Europe PMC: [PMC12216280](https://europepmc.org/article/PMC/PMC12216280)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 1, "MTF filter thickness information", unit nm, with a footnote "Filters thickness: (maximum: 2651), (minimum: 1755), (average: 2143)". The columns are the 19 layers of a TiO2/SiO2 stack ("1st layer", 2, … 19) plus a "Thickness" total; the rows are "Filter 1" to "Filter 36". What the paper says about it:
@@ -216,7 +220,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the Institute of Information & Communications Technology Planning & Evaluation (IITP)-ITRC (Information Technology Research Center) grant funded by the Korea government (MSIT) (IITP-2025-RS-2021-II211835) (to H.-N.L.); the Post-doc Value up Research Scientist Project grant funded by the GIST in 2025 (to H.-NL); and the National Research Foundation of Korea (NRF) grant funded by the MSIT with grant no. RS-2025-00561110 (to H.H.Y.)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
